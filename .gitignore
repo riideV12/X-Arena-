@@ -1,1 +1,16 @@
-nano .gitignore
+# Rahasia & History
+.gemini/
+.ssh/
+.bash_history
+.bashrc
+.config/
+.termux/
+.yarnrc
+.git/
+.gitignore
+
+# Android build
+app/build/
+.gradle/
+local.properties
+*.apk
